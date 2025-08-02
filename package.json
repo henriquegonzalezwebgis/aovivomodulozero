@@ -1,0 +1,39 @@
+{
+  "name": "webgis-fazenda-rio-grande",
+  "version": "1.0.0",
+  "description": "Sistema de Informação Geográfica Web para análise da expansão urbana de Fazenda Rio Grande/PR",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -c-1",
+    "dev": "http-server -p 8000 -c-1 -o",
+    "build": "echo 'Build completed - static files ready'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "webgis",
+    "leaflet",
+    "geojson",
+    "mapping",
+    "gis",
+    "urban-analysis",
+    "brazil",
+    "parana"
+  ],
+  "author": "Desenvolvedor WebGIS",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/henriquegonzalezwebgis/aovivomodulozero.git"
+  },
+  "bugs": {
+    "url": "https://github.com/henriquegonzalezwebgis/aovivomodulozero/issues"
+  },
+  "homepage": "https://henriquegonzalezwebgis.github.io/aovivomodulozero"
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGIS - Fazenda Rio Grande/PR</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Leaflet Control Layers CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-layers@1.0.0/dist/leaflet-control-layers.css" />
+
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS customizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-map-marked-alt"></i> WebGIS Fazenda Rio Grande/PR</h1>
+                <p>Sistema de Informação Geográfica Web - Análise de Expansão Urbana (2003-2023)</p>
+            </div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-layers"></i> Controle de Camadas</h3>
+            </div>
+
+            <div class="layer-controls">
+                <div class="control-group">
+                    <h4><i class="fas fa-map"></i> Mapas de Fundo</h4>
+                    <div class="radio-group" id="basemap-controls">
+                        <label class="radio-item">
+                            <input type="radio" name="basemap" value="osm" checked>
+                            <span class="radio-custom"></span>
+                            <span class="radio-label">OpenStreetMap</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="basemap" value="satellite">
+                            <span class="radio-custom"></span>
+                            <span class="radio-label">Satélite</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="basemap" value="topo">
+                            <span class="radio-custom"></span>
+                            <span class="radio-label">Topográfico</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h4><i class="fas fa-shapes"></i> Camadas de Dados</h4>
+                    <div class="checkbox-group" id="layer-controls">
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="area-2003-layer" checked>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-label">Área Urbana 2003</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="area-2023-layer" checked>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-label">Área Urbana 2023</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="municipio-layer" checked>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-label">Município</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h4><i class="fas fa-info-circle"></i> Informações</h4>
+                    <div class="info-panel" id="info-panel">
+                        <p>Clique em uma área para ver detalhes</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Map Container -->
+        <main class="main-content">
+            <div id="map"></div>
+
+            <!-- Loading indicator -->
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Carregando dados...</p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 WebGIS Fazenda Rio Grande/PR - Desenvolvido com Leaflet</p>
+                <div class="footer-links">
+                    <a href="#" id="fullscreen-btn"><i class="fas fa-expand"></i> Tela Cheia</a>
+                    <a href="#" id="reset-view-btn"><i class="fas fa-home"></i> Centralizar</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+
+</html>
